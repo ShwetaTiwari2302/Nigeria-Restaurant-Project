@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasserie de l'étoile ✨ Authentic French Cuisine ✨</title>
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .goog-te-banner-frame,
+        .goog-te-banner-frame.skiptranslate,
+        iframe.goog-te-banner-frame {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        body {
+            top: 0 !important;
+            position: static !important;
+        }
+
+        #google_translate_element,
+        .skiptranslate {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        .goog-tooltip {
+            display: none !important;
+        }
+
+        .goog-text-highlight {
+            background: none !important;
+            box-shadow: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ── HEADER ─────────────────────────────────────────────────────── -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <h4>Brasserie de l'étoile ✨</h4>
+            </div>
+
+            <!-- Desktop actions -->
+            <div class="header-actions desktop-only">
+                <div class="custom-dropdown notranslate" id="lang-dropdown-desktop">
+                    <div class="dropdown-toggle" id="dropdown-btn-desktop">
+                        Langues / Languages 🌍 <span class="chevron"></span>
+                    </div>
+                    <ul class="dropdown-menu" id="lang-menu-desktop">
+                        <li data-lang="fr">Français</li>
+                        <li data-lang="en">English</li>
+                        <li data-lang="ru">Russian</li>
+                        <li data-lang="es">Español</li>
+                        <li data-lang="it">Italiano</li>
+                        <li data-lang="pt">Português</li>
+                        <li data-lang="de">Deutsch</li>
+                        <li data-lang="ja">日本語</li>
+                        <li data-lang="ar">اللغة العربية</li>
+                        <li data-lang="zh-CN">中文</li>
+                        <li data-lang="nl">Nederlands</li>
+                        <li data-lang="iw">Hebrew</li>
+                        <li data-lang="hi">Indian (Hindi)</li>
+                    </ul>
+                </div>
+                <a href="#" class="btn-primary">Laissez un avis ! ⭐</a>
+            </div>
+
+            <!-- Hamburger (mobile only) -->
+            <button class="hamburger mobile-only" id="hamburger-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ── MOBILE DRAWER ──────────────────────────────────────────────── -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <img
+                src="https://assets.softr-files.com/applications/70b1a745-ee2b-4a0a-8788-00ddf63024bb/assets/d58980e5-ff1f-4c49-864e-e3f82148ab36.png"
+                alt="Logo Pitadine" style="width: 12rem;">
+            <button class="drawer-close" id="drawer-close">✕</button>
+        </div>
+
+        <!-- Language accordion in drawer -->
+        <div class="drawer-lang">
+            <div class="drawer-lang-toggle notranslate" id="drawer-lang-toggle">
+                Langues / Languages 🌍 <span class="chevron"></span>
+            </div>
+            <ul class="drawer-lang-menu notranslate" id="drawer-lang-menu">
+                <li data-lang="en">English</li>
+                <li data-lang="ru">Russian</li>
+                <li data-lang="es">Español</li>
+                <li data-lang="it">Italiano</li>
+                <li data-lang="pt">Português</li>
+                <li data-lang="de">Deutsch</li>
+                <li data-lang="ja">日本語</li>
+                <li data-lang="ar">اللغة العربية</li>
+                <li data-lang="zh-CN">中文</li>
+                <li data-lang="nl">Nederlands</li>
+                <li data-lang="iw">Hebrew</li>
+                <li data-lang="hi">Indian (Hindi)</li>
+            </ul>
+        </div>
+
+        <a href="#" class="btn-primary drawer-review-btn">Laissez un avis ! ⭐</a>
+    </div>
+
+    <!-- Hidden Google Translate element -->
+    <div id="google_translate_element"></div>
+
+    <!-- ── HERO ───────────────────────────────────────────────────────── -->
+   <section class="hero">
+    <h1>Bienvenue chez Brasserie de l'étoile ✨</h1>
+    <p>Cuisine française authentique — profitez d’un moment gourmand. Bon appétit !</p>
+</section>
+
+    <!-- ── CATEGORIES ─────────────────────────────────────────────────── -->
+    <section class="categories-section">
+        <h2>Categories</h2>
+        <div class="category-pills" id="dynamic-categories"></div>
+    </section>
+
+    <!-- ── MENU GRID ──────────────────────────────────────────────────── -->
+    <main class="menu-container">
+        <div class="menu-grid" id="dynamic-menu"></div>
+        <div class="see-more-container">
+            <button class="btn-outline">See more</button>
+        </div>
+    </main>
+
+    <!-- ── FOOTER ─────────────────────────────────────────────────────── -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#">Recrutement</a>
+                <a href="#">Site Internet</a>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="app.js"></script>
+
+    <!-- Google Translate -->
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'fr',
+                includedLanguages: 'en,ru,es,it,pt,de,ja,ar,zh-CN,nl,iw,hi',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+
+            // ── Kill Google bar ────────────────────────────────────────────
+            function killBar() {
+                const b = document.querySelector('.goog-te-banner-frame');
+                if (b) b.style.display = 'none';
+                document.body.style.top = '0';
+            }
+            setInterval(killBar, 300);
+
+            // ── Translate helper ───────────────────────────────────────────
+            function applyLang(code) {
+                const sel = document.querySelector('.goog-te-combo');
+                if (sel) {
+                    sel.value = code;
+                    sel.dispatchEvent(new Event('change', { bubbles: true }));
+                } else {
+                    document.cookie = "googtrans=/fr/" + code + "; path=/";
+                    window.location.reload();
+                }
+            }
+
+            // ── Desktop dropdown ───────────────────────────────────────────
+            const desktopBtn = document.getElementById('dropdown-btn-desktop');
+            const desktopMenu = document.getElementById('lang-menu-desktop');
+
+            desktopBtn.addEventListener('click', e => {
+                e.stopPropagation();
+                desktopMenu.classList.toggle('show');
+            });
+            document.addEventListener('click', () => desktopMenu.classList.remove('show'));
+            desktopMenu.querySelectorAll('li').forEach(li => {
+                li.addEventListener('click', () => {
+                    applyLang(li.dataset.lang);
+                    desktopMenu.classList.remove('show');
+                });
+            });
+
+            // ── Hamburger / Drawer ─────────────────────────────────────────
+            const hamburger = document.getElementById('hamburger-btn');
+            const drawer = document.getElementById('mobile-drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const closeBtn = document.getElementById('drawer-close');
+
+            function openDrawer() { drawer.classList.add('open'); overlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+            function closeDrawer() { drawer.classList.remove('open'); overlay.classList.remove('open'); document.body.style.overflow = ''; }
+
+            hamburger.addEventListener('click', openDrawer);
+            closeBtn.addEventListener('click', closeDrawer);
+            overlay.addEventListener('click', closeDrawer);
+
+            // ── Drawer language accordion ──────────────────────────────────
+            const drawerLangToggle = document.getElementById('drawer-lang-toggle');
+            const drawerLangMenu = document.getElementById('drawer-lang-menu');
+
+            drawerLangToggle.addEventListener('click', () => {
+                drawerLangMenu.classList.toggle('open');
+                drawerLangToggle.classList.toggle('open');
+            });
+
+            drawerLangMenu.querySelectorAll('li').forEach(li => {
+                li.addEventListener('click', () => {
+                    applyLang(li.dataset.lang);
+                    closeDrawer();
+                });
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
